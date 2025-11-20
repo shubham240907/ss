@@ -1,19 +1,1 @@
-# City Mobility & Pollution Insights (Streamlit)
 
-Single-file Streamlit app to explore a dataset and connect traffic with pollution.
-
-## Files
-- `app.py` — main Streamlit app (includes numpy + pandas usage)
-- `requirements.txt` — required Python packages
-
-## Dataset
-This project displays the dataset name as requested:
-`testmoz.com/14999242 (Dataset)`
-
-> The app will try to load the dataset from `https://testmoz.com/14999242`. If that URL isn't a direct CSV/Excel file the app will prompt you to upload a CSV / Excel file manually.
-
-## How to run locally
-1. Create a new Python virtual environment (recommended).
-2. Install dependencies:
-```bash
-pip install -r requirements.txt
